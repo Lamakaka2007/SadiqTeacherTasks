@@ -1,0 +1,1 @@
+[![Architecture diagram of lamakaka2007/sadiqteachertasks](https://gitdiagram.com/lamakaka2007/sadiqteachertasks/diagram.png)](https://gitdiagram.com/lamakaka2007/sadiqteachertasks?utm_source=readme&utm_medium=picture)
