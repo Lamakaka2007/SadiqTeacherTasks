@@ -1,0 +1,169 @@
+<html>
+<head>
+    <title>University List</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f1c27d;
+            color: #3e2415;
+        }
+
+        .container {
+            width: 90%;
+            margin: 50px auto;
+            padding: 30px;
+            background: #f6d99b;
+            border: 5px solid #6b3f20;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4a2a16;
+        }
+
+        .content {
+            display: flex;
+            gap: 30px;
+        }
+
+        .university-list {
+            width: 200px;
+            background: #d69a55;
+            border: 3px solid #6b3f20;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .university-list a {
+            display: block;
+            text-decoration: none;
+            color: white;
+            background: #70421f;
+            margin: 10px 0;
+            padding: 12px;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .university-list a:hover {
+            background: #9a6030;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #f8e2b3;
+        }
+
+        th {
+            background: #70421f;
+            color: white;
+            padding: 15px;
+            border: 2px solid #4b2915;
+        }
+
+        td {
+            padding: 12px;
+            border: 2px solid #80502b;
+            text-align: center;
+        }
+
+        td img {
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            border: 2px solid #6b3f20;
+        }
+
+        .submit {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 40px;
+            background: #70421f;
+            color: white;
+            border: 2px solid #4b2915;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>University List</h1>
+
+        <div class="content">
+
+            <div class="university-list">
+
+                <h2>Universities</h2>
+
+                <a href="https://www.khazar.org/" target="_blank">KHAZAR</a>
+
+                <a href="https://beu.edu.az/" target="_blank">BEU</a>
+
+                <a href="https://bsu.edu.az/" target="_blank">BSU</a>
+
+            </div>
+
+            <div>
+                <table>
+
+                    <tr>
+                        <th>University Name</th>
+                        <th>Population</th>
+                        <th>Location</th>
+                        <th>Photo</th>
+                    </tr>
+
+                    <tr>
+                        <td>Khazar University</td>
+                        <td>2500+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Khazar_University.jpg/640px-Khazar_University.jpg">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Baku Engineering University</td>
+                        <td>5000+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Baku_Engineering_University.jpg/640px-Baku_Engineering_University.jpg">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Baku State University</td>
+                        <td>20000+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Baku_State_University.jpg/640px-Baku_State_University.jpg">
+                        </td>
+                    </tr>
+
+                </table>
+            </div>
+
+        </div>
+
+        <div class="submit">
+            <button>SUBMIT</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
+
