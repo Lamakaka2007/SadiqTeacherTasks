@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<header th:fragment="header">
+    <img th:src="@{/images/logo.png}" alt="Library logo">
+    <strong th:text="${siteName}">Site name</strong>
+    <nav>
+        <a th:href="@{/books}">Books</a>
+        <a th:href="@{/books/new}">Add a book</a>
+    </nav>
+</header>
+
+<footer th:fragment="footer">
+    &copy; 2026 <span th:text="${siteName}">Site name</span>
+</footer>
+
+</body>
+</html>
